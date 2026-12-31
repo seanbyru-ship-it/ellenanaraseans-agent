@@ -31,13 +31,6 @@ const nunito = Nunito({
   display: "swap",
 });
 
-const heading = Baloo_2({
-  variable: "--font-heading",
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
-  display: "swap",
-});
-
 export const metadata: Metadata = {
   title: "Petualangan Hitung - Game Matematika Kelas 2 SD",
   description:
