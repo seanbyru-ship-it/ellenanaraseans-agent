@@ -31,6 +31,36 @@
 @theme {
   --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+  --font-heading: var(--font-baloo), ui-rounded, system-ui, sans-serif;
+}
+
+/* Math game palette: school-uniform red, sunny yellow, navy ink on a pale sky page. */
+.theme-game {
+  color-scheme: light;
+  --font-sans: var(--font-nunito), ui-rounded, system-ui, sans-serif;
+  --background: #eaf3ff;
+  --foreground: #1b2a4a;
+  --card: #ffffff;
+  --card-foreground: #1b2a4a;
+  --primary: #d7342b;
+  --primary-foreground: #ffffff;
+  --accent: #ffc83d;
+  --accent-foreground: #1b2a4a;
+  --muted: #eaf3ff;
+  --muted-foreground: #4a5878;
+  --border: rgb(27 42 74 / 15%);
+  --ring: #1b2a4a;
+  --radius: 1rem;
+}
+
+.game-press {
+  box-shadow: 0 5px 0 rgb(27 42 74 / 25%);
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+
+.game-press:not(:disabled):active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 rgb(27 42 74 / 25%);
 }
 
 :root {
